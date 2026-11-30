@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Форма</title>
+    <link rel="stylesheet" href="./css/my.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h5>  </h5>
+        </header>
+
+        <nav>
+            <ul>
+            <li><a href="./index.html">Первая страница</a></li>
+            <li><a href="./recipes.html">Рецепты</a></li>
+            <li><a class="active" aria-current="page" href="./form.html">Напишите нам</a></li>
+            <li><a href="./shop.html">Попробуйте наши блюда</a></li>
+            <li><a href="./program.html">Образовательная программа разработчицы</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <h5>Подпишитесь на нашу рассылку</h5>
+
+            <form action="https://www.bing.com/search" method="get" target="_blank">
+    <input type="hidden" name="q" value="Подписка на рассылку башкирской кухни">
+
+    <label>Ваше имя
+        <input type="text" name="first_name" value="Сумбель" placeholder="Введите ваше имя" required>
+    </label>
+    <label>Ваша фамилия
+        <input type="text" name="last_name" value="Абдуллина" placeholder="Введите вашу фамилию" required>
+    </label>
+    <label>Электронная почта
+        <input type="email" name="email" value="user@example.com" autocomplete="email" required>
+    </label>
+    <label>Кодовое слово
+        <input type="password" name="secret_word" value="bashkir2025" autocomplete="current-password">
+    </label>
+    <label>Возраст
+        <input type="number" name="age" value="18" min="1" max="120" required>
+    </label>
+    <label>Город
+        <input type="text" name="city" value="Уфа" required>
+    </label>
+    <label>Ваше любимое башкирское блюдо
+        <select name="favorite_dish">
+            <option value="uchpochmak">Учпочмак</option>
+            <option value="beshbarmak">Бешбармак</option>
+            <option value="kazy">Казы</option>
+            <option value="kyzyl_eremsek" selected>Кызыл эремсек</option>
+            <option value="katyk">Катык</option>
+        </select>
+    </label>
+
+    <label><input type="radio" name="subscribe" value="no">Не хочу получать сообщения рассылки</label>
+    <label><input type="radio" name="subscribe" value="yes" checked>Хочу получать сообщения рассылки</label>
+
+    <label><input type="checkbox" name="agree" value="yes" checked>Согласен с Положением об использовании</label>
+
+    <button type="submit">Отправить</button>
+</form>
+        </main>
+
+        <footer>
+            <p>© 2026 Башкирская кухня · Сайт Губайдуллиной Камилы</p>
+        </footer>
+    </div>
+</body>
+
+</html>
